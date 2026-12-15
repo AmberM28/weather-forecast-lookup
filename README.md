@@ -1,7 +1,7 @@
 # Weather Forecast Lookup
 
 ## Overview
-An interactive Python command-line application that retrieves the next available weather forecast interval for U.S. locations through OpenWeather. This project demonstrates API integration, location validation, JSON processing and clear communication of results.
+An interactive Python command line application that retrieves the next available weather forecast interval for U.S. locations through OpenWeather. This project demonstrates API integration, location validation, JSON processing and clear communication of results.
 
 ## Features
 - Search by five-digit U.S. ZIP code or city and two-letter state abbreviation.
